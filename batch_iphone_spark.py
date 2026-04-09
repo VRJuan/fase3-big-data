@@ -1,5 +1,11 @@
+import os
+
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import col, avg, count, desc
+
+
+os.environ.setdefault("PYSPARK_PYTHON", "python")
+os.environ.setdefault("PYSPARK_DRIVER_PYTHON", "python")
 
 spark = SparkSession.builder \
     .appName("Tarea3_iPhone_Batch") \
